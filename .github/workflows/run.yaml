@@ -7,7 +7,7 @@ on:
 
 jobs:
   Run:
-    runs-on: ubuntu-20.04
+    runs-on: ubuntu-22.04
     steps:
     - uses: actions/checkout@master
       with:
@@ -15,8 +15,6 @@ jobs:
 
     - name: "Set python"
       uses: actions/setup-python@v1
-      with:
-        python-version: "3.10"
 
     - name: "Start run ..."
       run: |
